@@ -5,7 +5,7 @@ const app = express();
 app.use(express.urlencoded({ extended: false }));
 let db = null;
 
-const TITLE = 'My Notes App';
+const TITLE = 'My Notes App (updated via Pull Request)';
 const escape = (s) => s.replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`);
 
 app.get('/version', (req, res) => res.json({ name: TITLE, version: '1.0.0' }));
